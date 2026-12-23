@@ -10,5 +10,5 @@
 ## For Fun
 🪐 [Galaxy Explorer](https://galaxy-explorer-kappa.vercel.app/) — tour the universe, land on planets, and walk from the Moon to Gwanghwamun Plaza, all in your browser.
 
-🇰🇷 [Seoul Explorer](https://seoul-explorer.vercel.app/) — walk Gwanghwamun Plaza into Gyeongbokgung, rebuilt from official heritage scans, and down to the subway below.
+🇰🇷 [Seoul Explorer](https://seoul-explorer.vercel.app/) — walk, drive and ride the subway through central Seoul, from Gyeongbokgung to Seoul Station: 15,000 real buildings, palaces rebuilt from official heritage scans, and 11 stations you can walk down into.
 
